@@ -40,6 +40,7 @@ const LANGUAGE_OPTIONS = [
   { value: 'fr', label: 'Français' },
   { value: 'ru', label: 'Русский' },
   { value: 'ja', label: '日本語' },
+  { value: 'ko', label: '한국어' },
   { value: 'vi', label: 'Tiếng Việt' },
 ] as const
 
